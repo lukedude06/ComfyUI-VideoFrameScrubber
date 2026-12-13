@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-video-frame-scrubber"
+description = "Scrub through generated videos with a video-player style timeline and extract any frame with one click."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/lukedude06/ComfyUI-VideoFrameScrubber"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Video Frame Scrubber"
+Icon = ""
